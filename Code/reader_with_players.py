@@ -198,7 +198,7 @@ class Reader_Polars:
 		self.data = self.data.drop_nulls(subset=self.other_game_fields)
 
 		# Load additional data
-		self.data2 = pl.read_json("/home/jsarrato/PersonalProjects/NBBA/Data/sportsbook/nba_archive_10Y.json")
+		self.data2 = pl.read_json("/home/jsarrato/dev/NBBA/Data/sportsbook/nba_archive_10Y.json")
 		self.data2 = self.data2.with_columns([
 			pl.col("home_team").map_elements(lambda x: mapping.get(x, x)).alias("home"),
 			pl.col("away_team").map_elements(lambda x: mapping.get(x, x)).alias("away"),

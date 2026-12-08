@@ -231,7 +231,7 @@ if __name__ == '__main__':
 	# Example usage:
 	start_date = datetime(int(sys.argv[1]),1,1)
 	end_date = datetime(int(sys.argv[1]),12,31)
-	csv_file = "/home/jsarrato/PersonalProjects/NBBA/Data/Complete_data/nba_games_"+str(sys.argv[1])+".csv"
+	csv_file = "/home/jsarrato/dev/NBBA/Data/Complete_data/nba_games_"+str(sys.argv[1])+".csv"
 
 	scraper = NBAGameScraper(csv_file, fetch_bet_data=True)
 	scraper.scrape(start_date, end_date, append=False)

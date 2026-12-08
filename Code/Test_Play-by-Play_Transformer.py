@@ -426,7 +426,7 @@ batch_size = 32
 epochs = 50
 
 # Dataset and DataLoader
-game_files = glob.glob('/home/jsarrato/PersonalProjects/NBBA/Data/Play-By-Play/2024-25/*v2.csv') + glob.glob('/home/jsarrato/PersonalProjects/NBBA/Data/Play-By-Play/2023-24/*v2.csv') + glob.glob('/home/jsarrato/PersonalProjects/NBBA/Data/Play-By-Play/2021-22/*v2.csv') + glob.glob('/home/jsarrato/PersonalProjects/NBBA/Data/Play-By-Play/2022-23/*v2.csv')
+game_files = glob.glob('/home/jsarrato/dev/NBBA/Data/Play-By-Play/2024-25/*v2.csv') + glob.glob('/home/jsarrato/dev/NBBA/Data/Play-By-Play/2023-24/*v2.csv') + glob.glob('/home/jsarrato/dev/NBBA/Data/Play-By-Play/2021-22/*v2.csv') + glob.glob('/home/jsarrato/dev/NBBA/Data/Play-By-Play/2022-23/*v2.csv')
 dataset = NBAPlayByPlayDataset(game_files, encode = False)
 
 train_dataset, val_dataset = torch.utils.data.random_split(dataset, [int(len(dataset)*0.8), len(dataset) - int(len(dataset)*0.8)])

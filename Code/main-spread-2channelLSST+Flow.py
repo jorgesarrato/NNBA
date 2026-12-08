@@ -26,9 +26,9 @@ import pandas as pd
 import multiprocessing as mp
 
 
-#r_polars = reader.Reader_Polars('../Data/Complete_data/merged_nba_games_updating.csv', '/home/jsarrato/PersonalProjects/NBBA/players_data.csv', latest_matches=30, latest_vs_matches = 30, latest_other_matches = 0, latest_player_dates=0)
+#r_polars = reader.Reader_Polars('../Data/Complete_data/merged_nba_games_updating.csv', '/home/jsarrato/dev/NBBA/players_data.csv', latest_matches=30, latest_vs_matches = 30, latest_other_matches = 0, latest_player_dates=0)
 
-r_polars = reader.Reader_Polars('/home/jsarrato/PersonalProjects/NBBA/Data/DataNew_advanced/processed_team_boxscores_ML.csv', '/home/jsarrato/PersonalProjects/NBBA/Data/DataNew_advanced/processed_player_boxscores.csv', latest_matches=10, latest_vs_matches = 2, latest_other_matches = 0, latest_player_dates=0)
+r_polars = reader.Reader_Polars('/home/jsarrato/dev/NBBA/Data/DataNew_advanced/processed_team_boxscores_ML.csv', '/home/jsarrato/dev/NBBA/Data/DataNew_advanced/processed_player_boxscores.csv', latest_matches=10, latest_vs_matches = 2, latest_other_matches = 0, latest_player_dates=0)
 
 
 dataset_current_game, dataset_old_games_home, dataset_old_games_away, dataset_old_games_vs, dataset_players_home, dataset_players_away, labels_spread, labels_total, bet_pred, bet_pred_total, dates, home_teams, away_teams = r_polars.make_dataset()

@@ -31,7 +31,7 @@ def extract_money_lines(url, dateStr):
 
 
 
-games_df = pd.read_csv('/home/jsarrato/PersonalProjects/NBBA/Data/DataNew_advanced/processed_team_boxscores.csv')
+games_df = pd.read_csv('/home/jsarrato/dev/NBBA/Data/DataNew_advanced/processed_team_boxscores.csv')
 
 
 games_df['HomeML'] = ''
@@ -75,4 +75,4 @@ for date in tqdm(games_df['Date'].unique()):
 			games_df.loc[df_date.index[df_date['away'] == df.iloc[ii]['full_name']][0], 'AwayML'] = df['odds.' + df.iloc[ii]['homeAway'] + '.moneyLine'][ii]
 			
 
-games_df.to_csv('/home/jsarrato/PersonalProjects/NBBA/Data/DataNew_advanced/processed_team_boxscores_ML.csv', index = False)
+games_df.to_csv('/home/jsarrato/dev/NBBA/Data/DataNew_advanced/processed_team_boxscores_ML.csv', index = False)

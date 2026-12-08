@@ -83,7 +83,7 @@ class reader:
 		
 		
 		
-		self.data2 = pd.read_json('/home/jsarrato/PersonalProjects/NBBA/Data/sportsbook/nba_archive_10Y.json')
+		self.data2 = pd.read_json('/home/jsarrato/dev/NBBA/Data/sportsbook/nba_archive_10Y.json')
 		# Apply the mapping and drop rows where the value is 0
 		self.data2['home_team'] = self.data2['home_team'].map(mapping).dropna()
 		self.data2['away_team'] = self.data2['away_team'].map(mapping).dropna()
@@ -330,7 +330,7 @@ class Reader_Polars:
 		self.data = self.data.drop_nulls(subset=self.other_game_fields)
 
 		# Load additional data
-		self.data2 = pl.read_json("/home/jsarrato/PersonalProjects/NBBA/Data/sportsbook/nba_archive_10Y.json")
+		self.data2 = pl.read_json("/home/jsarrato/dev/NBBA/Data/sportsbook/nba_archive_10Y.json")
 		self.data2 = self.data2.with_columns([
 			pl.col("home_team").map_elements(lambda x: mapping.get(x, x)).alias("home"),
 			pl.col("away_team").map_elements(lambda x: mapping.get(x, x)).alias("away"),

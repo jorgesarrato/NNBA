@@ -71,7 +71,7 @@ if __name__ == '__main__':
 
     for season in seasons:
 
-        folder = '/home/jsarrato/PersonalProjects/NBBA/Data/Play-By-Play/'+season
+        folder = '/home/jsarrato/dev/NBBA/Data/Play-By-Play/'+season
 
         if not os.path.exists(folder):
             os.makedirs(folder)
